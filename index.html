@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Señorita Kinky | El Diván Digital</title>
+    <meta name="description" content="No solo muestro, conecto. No solo provoco, transformo. ✨">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔮</text></svg>">
+</head>
+<body>
+    <!-- Cursor personalizado -->
+    <div class="custom-cursor"></div>
+
+    <!-- Loader inicial -->
+    <div class="loader">
+        <div class="phone-container">
+            <div class="phone">📱</div>
+            <div class="anime-case">✨</div>
+        </div>
+        <p class="loader-text">Conectando con el misterio...</p>
+    </div>
+
+    <!-- Contenido principal -->
+    <main class="container">
+        <!-- Header con efecto dual -->
+        <header class="hero-section">
+            <div class="mystery-overlay"></div>
+            <div class="profile-section">
+                <div class="avatar-container">
+                    <div class="avatar-mystery">
+                        <div class="phone-avatar">📱</div>
+                        <div class="anime-glow"></div>
+                    </div>
+                </div>
+                <div class="profile-info">
+                    <h1 class="profile-name">
+                        <span class="kinky-text">Señorita Kinky</span>
+                        <span class="diana-text">Diana</span>
+                    </h1>
+                    <p class="profile-tagline">No solo muestro, conecto. No solo provoco, transformo.</p>
+                    <div class="kinky-points">
+                        <span class="points-label">Puntos Kinky</span>
+                        <span class="points-value" id="kinkyPoints">0</span>
+                        <div class="points-bar">
+                            <div class="points-fill"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Promoción activa con timer -->
+        <section class="promo-section" id="activePromo">
+            <div class="promo-card">
+                <div class="promo-header">
+                    <span class="promo-badge">🔥 EXCLUSIVO</span>
+                    <div class="timer" id="promoTimer">
+                        <span id="hours">00</span>:<span id="minutes">00</span>:<span id="seconds">00</span>
+                    </div>
+                </div>
+                <h3 class="promo-title">El Diván Premium - 50% OFF</h3>
+                <p class="promo-desc">Solo las primeras 20 plazas. El precio sube cada hora.</p>
+                <div class="promo-price">
+                    <span class="old-price">$50</span>
+                    <span class="new-price">$25</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grid de enlaces principales -->
+        <section class="links-grid">
+            <!-- Telegram VIP -->
+            <a href="#" class="link-card vip-card" data-points="10">
+                <div class="card-icon">💎</div>
+                <div class="card-content">
+                    <h3>El Diván VIP</h3>
+                    <p>+2000 archivos exclusivos</p>
+                    <span class="member-count">🔥 894 miembros</span>
+                </div>
+                <div class="card-arrow">→</div>
+            </a>
+
+            <!-- Telegram Free -->
+            <a href="#" class="link-card telegram-card" data-points="5">
+                <div class="card-icon">💌</div>
+                <div class="card-content">
+                    <h3>Canal Gratuito</h3>
+                    <p>Historias, teasers y dinámicas</p>
+                    <span class="new-badge">NUEVO CONTENIDO</span>
+                </div>
+                <div class="card-arrow">→</div>
+            </a>
+
+            <!-- Instagram -->
+            <a href="#" class="link-card instagram-card" data-points="3">
+                <div class="card-icon">📸</div>
+                <div class="card-content">
+                    <h3>Instagram</h3>
+                    <p>Reels, stories y #SoyKinky</p>
+                    <span class="hashtag">#SoyKinky</span>
+                </div>
+                <div class="card-arrow">→</div>
+            </a>
+
+            <!-- Twitter -->
+            <a href="#" class="link-card twitter-card" data-points="3">
+                <div class="card-icon">🐦</div>
+                <div class="card-content">
+                    <h3>Twitter</h3>
+                    <p>Sin censura, sin filtros</p>
+                    <span class="live-badge">🔴 EN VIVO</span>
+                </div>
+                <div class="card-arrow">→</div>
+            </a>
+
+            <!-- Sensorium -->
+            <a href="#" class="link-card sensorium-card" data-points="15">
+                <div class="card-icon">🧠</div>
+                <div class="card-content">
+                    <h3>Sensorium</h3>
+                    <p>Experiencias neuroacústicas</p>
+                    <span class="experimental-badge">EXPERIMENTAL</span>
+                </div>
+                <div class="card-arrow">→</div>
+            </a>
+
+            <!-- Mapa del Deseo -->
+            <a href="#" class="link-card desire-map-card" data-points="20">
+                <div class="card-icon">🗺️</div>
+                <div class="card-content">
+                    <h3>Mapa del Deseo</h3>
+                    <p>Tu escalera hacia lo íntimo</p>
+                    <span class="exclusive-badge">SOLO VIP</span>
+                </div>
+                <div class="card-arrow">→</div>
+            </a>
+        </section>
+
+        <!-- Recompensas desbloqueables -->
+        <section class="rewards-section">
+            <h2 class="section-title">Recompensas Kinky</h2>
+            <div class="rewards-grid">
+                <div class="reward-item locked" data-required="50">
+                    <div class="reward-icon">🎁</div>
+                    <span class="reward-name">Pack Secreto</span>
+                    <span class="reward-points">50 pts</span>
+                </div>
+                <div class="reward-item locked" data-required="100">
+                    <div class="reward-icon">💋</div>
+                    <span class="reward-name">Audio Personal</span>
+                    <span class="reward-points">100 pts</span>
+                </div>
+                <div class="reward-item locked" data-required="200">
+                    <div class="reward-icon">👑</div>
+                    <span class="reward-name">Círculo Íntimo</span>
+                    <span class="reward-points">200 pts</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Easter egg section -->
+        <section class="mystery-section">
+            <div class="mystery-hint" id="mysteryHint">
+                <p>🔮 Los secretos se revelan a quienes saben buscar...</p>
+                <div class="hint-code">Código: <span id="dailyCode">KNK</span><span id="dateCode"></span></div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p class="footer-text">Creado con misterio y pasión</p>
+            <div class="social-icons">
+                <span class="social-icon">✨</span>
+                <span class="social-icon">💎</span>
+                <span class="social-icon">🔮</span>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Partículas flotantes -->
+    <div class="particles-container">
+        <div class="particle">✨</div>
+        <div class="particle">💫</div>
+        <div class="particle">🔮</div>
+        <div class="particle">💎</div>
+        <div class="particle">🌙</div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
